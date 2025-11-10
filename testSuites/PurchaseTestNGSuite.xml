@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Purchase Suite" thread-count="2" parallel="tests">
+
+    <groups>
+        <run>
+            <include name="Purchase"/>
+        </run>
+    </groups>
+    <test name="Submit Order Test">
+        <classes>
+            <class name="Chaitali.SubmitOrder"/>
+        </classes>
+    </test>
+    <test name="Error Validation Test">
+        <classes>
+            <class name="Chaitali.ErrorValidation"/>
+        </classes>
+    </test>
+</suite>
